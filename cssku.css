@@ -1,0 +1,66 @@
+.bar{
+    border:1px solid black;
+    width:100%;
+    height: 40px;
+    margin:5px 0 20px 0;
+    border-radius: 20px;
+}
+.bar #perakitan{
+    width: 10%;
+    height:40px;
+    background-color: #0099ff;
+    display:inline-block;
+    border-radius: 20px;
+}
+.bar #perakitan:hover{
+    width:80%;
+    height: 40px;
+    transition: 2s;
+}
+.bar #lari{
+    width: 10%;
+    height:40px;
+    background-color: #0099ff;
+    display:inline-block;
+    border-radius: 20px;
+}
+.bar #lari:hover{
+    width:90%;
+    height: 40px;
+    transition: 2s;
+}
+    .bar #game{
+    width: 10%;
+    height:40px;
+    background-color: #0099ff;
+    display:inline-block;
+    border-radius: 20px;
+}
+.bar #game:hover{
+    width:50%;
+    height: 40px;
+    transition: 2s;
+}
+    .bar #ngaji{
+    width: 10%;
+    height:40px;
+    background-color: #0099ff;
+    display:inline-block;
+    border-radius: 20px;
+}
+.bar #ngaji:hover{
+    width:99%;
+    height: 40px;
+    transition: 2s;
+}
+    .bar #gym{
+    width: 10%;
+    height:40px;
+    background-color: #0099ff;
+    display:inline-block;
+    border-radius: 20px;
+}
+.bar #gym:hover{
+    width:60%;
+    height: 40px;
+    transition: 2s;
